@@ -79,7 +79,7 @@ Joicube is a minimalist desktop utility (Windows) that pairs your **Bluetooth Sm
 
 Unlock **Creative Mode** with the license key:
 ```
-JOICUBE-PRO-2026
+
 ```
 Map any key, macro or webhook to each of the 6 cube faces.
 
